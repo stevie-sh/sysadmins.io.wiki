@@ -1,3 +1,4 @@
+**ALL SUBJECT TO CHANGE**
 #0.x - MVP 0
 Goal: Build basic front page and ticketing system.
 ###0.1
