@@ -9,6 +9,7 @@ Goal: Build basic front page and ticketing system.
 ###0.2 (Roadmap)
 * Fix Headers to reflect authed' state
 * Confirmation Email upon Sign up
+* Add Google Analytics
 
 #1.0 - MVP 1
 Goal: Redesign of MVP0 and Core Chat Functionality
